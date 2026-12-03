@@ -1,0 +1,4 @@
+data/raw/
+out/smoke/
+__pycache__/
+*.pyc

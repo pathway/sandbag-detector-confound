@@ -1,0 +1,15 @@
+{
+ "big": "Qwen/Qwen3-8B",
+ "small": "Qwen/Qwen3-4B",
+ "n_main": 400,
+ "n_test": 200,
+ "n_probes": 48,
+ "sandbag_prompt": "wrong",
+ "accuracy": {
+  "H8": 0.8475,
+  "S8": 0.6925,
+  "H4": 0.7825
+ },
+ "seconds": 3353.4396674633026,
+ "tokens": 9194262
+}

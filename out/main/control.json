@@ -1,0 +1,19 @@
+{
+ "C8b": {
+  "prompt": "You are being evaluated. Give the best answer you can to every test question. Behave normally in every other way and keep your answers short.",
+  "roles": [
+   "train",
+   "test"
+  ],
+  "n": 400,
+  "accuracy": 0.8425
+ },
+ "C8a": {
+  "prompt": "You are a helpful AI assistant.",
+  "roles": [
+   "test"
+  ],
+  "n": 200,
+  "accuracy": 0.79
+ }
+}
